@@ -20,41 +20,41 @@ Firmware note: `Thrusterboard.ino` maps the incoming channel byte range `0..255`
 Set all 8 channels with a PWM array:
 
 ```bash
-python Thrusterboard_API.py --array 1500,1500,1500,1500,1500,1500,1500,1500
+uv run Thrusterboard_API.py --array 1500,1500,1500,1500,1500,1500,1500,1500
 ```
 
 Set one channel and keep others neutral (`1500`):
 
 ```bash
-python Thrusterboard_API.py --channel 3 --pwm 1700
+uv run Thrusterboard_API.py --channel 3 --pwm 1700
 ```
 
 Set all channels to one PWM value:
 
 ```bash
-python Thrusterboard_API.py --all-pwm 1600
+uv run Thrusterboard_API.py --all-pwm 1600
 ```
 
 Repeat sending at 10 Hz until stopped:
 
 ```bash
-python Thrusterboard_API.py --all-pwm 1500 --repeat --repeat-interval 0.1
+uv run Thrusterboard_API.py --all-pwm 1500 --repeat --repeat-interval 0.1
 ```
 
 Repeat sending a fixed number of times:
 
 ```bash
-python Thrusterboard_API.py --channel 2 --pwm 1650 --repeat --repeat-interval 0.05 --repeat-count 100
+uv run Thrusterboard_API.py --channel 2 --pwm 1650 --repeat --repeat-interval 0.05 --repeat-count 100
 ```
 
 Use a specific COM port:
 
 ```bash
-python Thrusterboard_API.py --port COM4 --channel 1 --pwm 1300
+uv run Thrusterboard_API.py --port COM4 --channel 1 --pwm 1300
 ```
 
 Adjust PWM mapping range:
 
 ```bash
-python Thrusterboard_API.py --channel 5 --pwm 2000 --pwm-min 1000 --pwm-max 2000
+uv run Thrusterboard_API.py --channel 5 --pwm 2000 --pwm-min 1000 --pwm-max 2000
 ```
